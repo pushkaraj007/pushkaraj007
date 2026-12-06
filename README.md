@@ -1,30 +1,22 @@
 ### Pushkaraj Chaudhari
 
-Software Engineer in Innovation Labs & the AI Competency Center at Linedata. I build production RAG architectures, multi-agent analytics engines, and browser-based data tools.
+Full-Stack AI Engineer based in Mumbai. I spend my days building RAG systems, multi-agent data pipelines, and browser-native developer tools—and my nights breaking them down on my blog.
 
-- **Building:** [SchemaBrief](https://github.com/pushkaraj007/SchemaBrief) — an in-browser data explorer, visual ER diagrammer, and Text-to-SQL/Chart workbench powered by DuckDB-Wasm, React, and React Flow.
-- **Writing:** Technical deep dives on production RAG pipelines, hybrid document extraction, and retrieval architecture at [pushkaraj-writes.ai.studio](https://pushkaraj-writes.ai.studio).
-
----
-
-### Selected Engineering Work
-
-* **Enterprise AML & GRC RAG Platform (American Express engagement via Linedata)**
-  Productionized a conversational RAG platform for Risk and GRC workflows—improving RAGAS context recall from 70% to >85% and cutting query latency from 60–90s down to under 20s.
-
-* **Multi-Agent Analytics & NL2SQL Engine**
-  Architected a full-stack reporting platform (`LangGraph`, `FastAPI`, `React`) supporting 7 database engines alongside Excel and Parquet sources, achieving 87% SQL accuracy across 100+ column schemas.
-
-* **Semantic Schema Intelligence Layer**
-  Built a metadata and foreign-key mapping catalog that achieved 98% table-selection accuracy and 18/18 join-plan coverage at 2.7 ms per query on a 47-question benchmark.
-
-* **Enterprise Knowledge & Reconciliation Systems**
-  Shipped *Linedata Copilot* (Azure-deployed RAG across 10,000+ documents serving 500+ employees using `LanceDB`, `ChromaDB`, `AWS Bedrock`, and `Ollama`), *Solution Directory* (internal project discovery via Microsoft Graph API & MSAL SSO), and an automated balance-sheet reconciliation multi-agent workflow.
+- **Currently building:** [SchemaBrief](https://github.com/pushkaraj007/SchemaBrief) — an in-browser SQL workbench, visual ER diagrammer, and Text-to-SQL/Chart engine running on DuckDB-Wasm and React.
+- **Writing:** Deep dives on production RAG pipelines, hybrid retrieval, and document layout parsing at [pushkaraj-writes.ai.studio](https://pushkaraj-writes.ai.studio).
+- **Focus areas:** Agentic workflows, semantic schema intelligence, hybrid dense/sparse vector search, and low-latency LLM systems.
 
 ---
 
-### Core Stack
+### Tech Stack
 
-* **AI & Orchestration:** Python, LangGraph, LangChain, CrewAI, RAGAS, LangSmith, AWS Bedrock, Ollama
-* **Retrieval & Data:** Qdrant, pgvector, LanceDB, ChromaDB, FAISS, DuckDB, PostgreSQL, SQL
-* **Backend & Frontend:** FastAPI, TypeScript, React, Next.js, GraphQL, Docker, Azure, GitHub Actions
+**AI & Agents**
+`Python` · `LangGraph` · `LangChain` · `CrewAI` · `RAGAS` · `LangSmith` · `AWS Bedrock` · `Ollama`
+
+**Data & Retrieval**
+`Qdrant` · `pgvector` · `LanceDB` · `ChromaDB` · `FAISS` · `DuckDB` · `PostgreSQL` · `SQL`
+
+**Full-Stack & Cloud**
+`FastAPI` · `TypeScript` · `React` · `Next.js` · `GraphQL` · `Docker` · `Azure` · `GitHub Actions`
+
+---
